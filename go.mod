@@ -1,4 +1,4 @@
-module github.com/charmbracelet/bubbletea-app-template
+module github.com/gvyronos/tui
 
 go 1.24.2
 
